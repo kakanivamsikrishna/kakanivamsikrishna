@@ -1,99 +1,85 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=230&section=header&text=Vamsi%20Krishna%20Kakani&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DevOps%20Engineer%20%7C%20Cloud%20and%20Automation&descSize=20&descAlignY=58" alt="header banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0E75B6&height=200&section=header&text=Vamsi%20Krishna%20Kakani&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=DevOps%20Engineer%20%7C%20Cloud%20Architect%20%7C%20Automation%20Expert&descSize=22&descAlignY=65" alt="header banner" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B%2C+I'm+Vamsi+Krishna;Passionate+DevOps+Engineer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Automating+everything%2C+one+pipeline+at+a+time;Building+scalable+%26+reliable+cloud+infrastructure" alt="Typing SVG" />
+  <a href="https://github.com/kakanivamsikrishna">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=640&lines=Engineering+scalable+cloud+infrastructure;Optimizing+CI%2FCD+pipelines+for+velocity;Automating+the+complex%2C+simplifying+the+reliable" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kakanivamsikrishna&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/kakanivamsikrishna?label=Followers&style=for-the-badge&color=0e75b6&logo=github" alt="followers" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-2ea44f?style=for-the-badge" alt="open to collaboration" />
-</p>
-
-<p align="center">
-  <img src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif" alt="coding" width="380" />
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration-2ea44f?style=for-the-badge" alt="collaboration" />
+  <img src="https://img.shields.io/github/followers/kakanivamsikrishna?label=Network&style=for-the-badge&color=0e75b6&logo=github" alt="followers" />
+  <img src="https://komarev.com/ghpvc/?username=kakanivamsikrishna&label=Visits&color=0e75b6&style=for-the-badge" alt="views" />
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## ⚡ Professional Summary
 
-I'm a **DevOps Engineer** who loves turning manual, repetitive work into clean, automated, and reliable systems. I enjoy bridging the gap between development and operations with CI/CD, containers, and infrastructure as code.
+I am a **DevOps Engineer** dedicated to bridging the gap between high-velocity development and rock-solid operations. My focus is on eliminating toil through systemic automation, implementing Infrastructure as Code (IaC), and building resilient cloud environments that scale seamlessly.
 
-| | |
-|---|---|
-| 🔭 **Currently working on** | DevOps projects |
-| 🌱 **Currently learning** | Kubernetes · Terraform · AWS |
-| 👯 **Looking to collaborate on** | DevOps & Cloud projects |
-| 💬 **Ask me about** | DevOps & AWS |
-| ⚡ **Fun fact** | If I do it twice, I automate it |
+- 🚀 **Core Expertise**: CI/CD Pipeline Optimization, Container Orchestration, and Cloud Governance.
+- 🛠️ **Philosophy**: If a task is performed twice, it is a candidate for automation.
+- 🎯 **Current Focus**: Advanced Kubernetes patterns, Terraform modularization, and AWS cost optimization.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Ecosystem
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,git,github,linux,bash&theme=dark&perline=9" alt="tech stack" />
+### Cloud & Orchestration
+<p align="left">
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Containers-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/IaC-Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+### Infrastructure & Automation
+<p align="left">
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 </p>
 
----
-
-## 🗺️ Learning Roadmap
-
-```text
- Linux ─▶ Git ─▶ Docker ─▶ Jenkins (CI/CD) ─▶ AWS ─▶ Terraform ─▶ Kubernetes
-   ✅       ✅       ✅           ✅           ✅        ✅           ✅
-```
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kakanivamsikrishna&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kakanivamsikrishna&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kakanivamsikrishna&theme=tokyonight&hide_border=true&border_radius=12" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kakanivamsikrishna&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="100%" />
+### Systems & Scripting
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" />
 </p>
 
 ---
 
-## 🤝 Let's Connect
+## 📈 Engineering Impact
 
 <p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kakanivamsikrishna&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" alt="stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kakanivamsikrishna&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kakanivamsikrishna&theme=tokyonight&hide_border=true&border_radius=10" alt="streak" />
+</p>
+
+---
+
+## 🤝 Connect & Collaborate
+
+I am always open to discussing cloud architecture, DevOps best practices, or collaborating on open-source infrastructure projects.
+
+<p align="left">
   <a href="https://www.linkedin.com/in/vamsi-krishna-analyst-capgemini/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:kvamsikrishna789@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/kakanivamsikrishna" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
-<p align="center"><i>"Automate the boring stuff, so you can focus on building what matters."</i></p>
-
-<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=120&section=footer" alt="footer" width="100%" />
+  <br>
+  <i>"Engineering the invisible infrastructure that powers the visible world."</i>
+  <br>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0E75B6&height=100&section=footer" alt="footer" width="100%" />
 </p>
